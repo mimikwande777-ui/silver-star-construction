@@ -1,0 +1,6 @@
+{
+  "name": "Silver Star Construction",
+  "description": "Modern website for Silver Star Construction",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
